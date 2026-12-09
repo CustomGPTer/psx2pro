@@ -1,10 +1,11 @@
-## PSX2 Pro 1.0.6
+## PSX2 Pro 1.0.7
 
-Fixes PSX2 Pro closing as soon as it is opened.
+A new opening screen.
 
-- 1.0.5 closed straight away on every phone, before showing anything. It now opens normally
+- Rebuilt opening screen: the mark, name and tagline now sit exactly in the centre of every screen
+- New 2-second opening animation: a disc spins up with its grooves opening out and a light sheen racing round, then the "2" rises out of it with a blue flare and the name rises in letter by letter
 - Nothing else changed. The PS2 engine is the same, and your library, saves and settings carry over
 
-The matching GPL source code is attached as PSX2Pro-1.0.6-source.zip.
+The matching GPL source code is attached as PSX2Pro-1.0.7-source.zip.
 
 Download PSX2Pro.apk below, or from https://torusapps.com/psx2pro/
