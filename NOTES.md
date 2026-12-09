@@ -1,9 +1,10 @@
-## PSX2 Pro 1.0.5
+## PSX2 Pro 1.0.6
 
-The first release on torusapps.com.
+Fixes PSX2 Pro closing as soon as it is opened.
 
-PSX2 Pro plays your own PlayStation 2 discs from ISO, CHD or BIN/CUE, using a BIOS from your own console. It keeps your library, saves and memory cards on the phone, and a second phone can join as Player 2 over Wi-Fi or Bluetooth. No adverts, no account and no tracking.
+- 1.0.5 closed straight away on every phone, before showing anything. It now opens normally
+- Nothing else changed. The PS2 engine is the same, and your library, saves and settings carry over
 
-The matching GPL source code is attached as PSX2Pro-1.0.5-source.zip.
+The matching GPL source code is attached as PSX2Pro-1.0.6-source.zip.
 
 Download PSX2Pro.apk below, or from https://torusapps.com/psx2pro/
