@@ -12,6 +12,27 @@
 
 PSX2 Pro plays your own PlayStation 2 discs from ISO, CHD or BIN/CUE, using a BIOS from your own console. It keeps your library, saves and memory cards on the phone, and a second phone can join as Player 2 over Wi-Fi or Bluetooth. No adverts, no account and no tracking.
 
+### Playing
+
+- **ARMSX2 core:** PS2 emulation built for 64-bit ARM phones.
+- **ISO, CHD and BIN/CUE:** Multi-disc sets group together when the folder makes it clear.
+- **Per-game profiles:** Settings, saves and play history for each title.
+- **Screenshots:** Saved to your gallery or as PNG files, checked before they are published.
+
+### Your library
+
+- **Links or private copies:** Play from your own folders, or keep a private copy in the app.
+- **Backups:** Saves-only or full backups, verified before they are written.
+- **Relinking:** Move a disc and relink it without losing its card, profile or saves.
+- **Tidy storage:** Manage disc copies to free up space safely.
+
+### Player 2
+
+- **Wi-Fi:** Pair by QR code, or by address and code.
+- **Bluetooth:** Pair the phones in Android's settings first.
+- **Controller-friendly:** The on-screen controls hide when a controller is connected.
+- **No server:** The phones talk directly to each other.
+
 > **Please read before you download:** Playing copies of games you have no right to copy can break copyright law. [What the law says](https://torusapps.com/law/#psx2pro).
 
 ## Download the PSX2 Pro APK
