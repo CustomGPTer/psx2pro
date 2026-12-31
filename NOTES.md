@@ -1,5 +1,7 @@
-PSX2 Pro 1.0.9: fixes for saves and controls.
+PSX2 Pro 1.0.10
 
-- The right stick now works on controllers that report it on the RX and RY axes. Controllers that use Z and RZ work as before.
+New
+- Now in eleven languages: English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
+- PSX2 Pro follows your phone's language, or pick one in Settings > Language.
 
-Installs over the earlier version and keeps your games, saves and settings.
+Nothing else has changed. Install over your current PSX2 Pro to keep everything.
